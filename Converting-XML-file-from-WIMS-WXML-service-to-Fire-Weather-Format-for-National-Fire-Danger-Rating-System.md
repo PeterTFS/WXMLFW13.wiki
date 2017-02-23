@@ -1,4 +1,4 @@
-HELP document on convertint XML file from WIMS WXML service to Fire Weather Format:
+HELP document on converting XML file from WIMS WXML service to Fire Weather Format:
 
 Purpose:
 The script download the daily observation from WIMS WXML service and generate the Fire Weather data format (FW13) for RAWS stations. 
